@@ -13,6 +13,7 @@ func gerar_salas(tamanho_grid: Vector2i) -> Array[Vector2i]:
 	
 	# Comecar com um ponto aleatório no centro
 	var ponto_do_meio = Vector2i(tamanho_grid.x/2, tamanho_grid.y/2)
+	pontos.append(ponto_do_meio)
 	pontos_ativos.append(ponto_do_meio)
 	
 	# Colocar o ponto inicial como sala
